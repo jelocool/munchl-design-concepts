@@ -1,11 +1,11 @@
 {
-    "name": "MunchL",
-    "short_name": "MunchL",
+    "name": "dishdash",
+    "short_name": "dishdash",
     "start_url": ".",
     "display": "standalone",
     "background_color": "#0175C2",
     "theme_color": "#0175C2",
-    "description": "Manage your restaurant, bar or club on MunchL.",
+    "description": "A new Flutter project.",
     "orientation": "portrait-primary",
     "prefer_related_applications": false,
     "icons": [

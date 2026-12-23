@@ -1,2 +1,0 @@
-# Single-page app: Cloudflare Pages serves index.html for unknown paths by
-# itself (as long as there is no 404.html), so no catch-all rule is needed.
