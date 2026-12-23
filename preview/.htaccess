@@ -1,0 +1,8 @@
+# Apache (GoDaddy cPanel hosting): send every unknown path to the app so deep
+# links like /restaurant/123 or /reset-password work, and serve the app over HTTPS.
+RewriteEngine On
+RewriteCond %{HTTPS} off
+RewriteRule ^(.*)$ https://%{HTTP_HOST}/$1 [R=301,L]
+RewriteCond %{REQUEST_FILENAME} !-f
+RewriteCond %{REQUEST_FILENAME} !-d
+RewriteRule ^ index.html [L]

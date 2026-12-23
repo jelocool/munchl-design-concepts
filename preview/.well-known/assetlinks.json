@@ -1,0 +1,12 @@
+[
+  {
+    "relation": ["delegate_permission/common.handle_all_urls"],
+    "target": {
+      "namespace": "android_app",
+      "package_name": "com.MunchL.app",
+      "sha256_cert_fingerprints": [
+        "E3:07:1F:C1:99:86:82:2F:57:C7:AE:A4:43:9D:61:A5:84:95:00:95:3F:F2:96:C7:9A:8E:93:E3:2B:C2:F3:5F"
+      ]
+    }
+  }
+]
